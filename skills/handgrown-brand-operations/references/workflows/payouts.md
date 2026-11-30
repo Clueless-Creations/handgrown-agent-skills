@@ -56,6 +56,10 @@ A match is corrected, never edited. Notes cannot be changed, so save a new note 
 
 Tell the person what you could not set up and what it blocks. Contractor tax forms and year-end filing, such as the W-9 and 1099 in the United States, live in the brand's books; whether a payment is reportable is their accountant's call, not yours.
 
+## QuickBooks bills sent from Handgrown
+
+When `handgrown_quickbooks_bill_batch` is listed and the brand sends its bills to QuickBooks Online from Handgrown, read the month's batch with it instead of entering bills yourself. Show each person, their lines, their total and whether their bill is in QuickBooks, being checked, refused, waiting for a QuickBooks 1099 vendor or not sent yet. Say when lines were already billed under an earlier approval, and name each person whose pay changed after their bill went to QuickBooks: that bill is fixed in QuickBooks. If QuickBooks is not connected, needs reconnecting or is not turned on, say so and that no bill can go until it is. Hosts that render the Handgrown view show this for you. You never send a bill: only the person sends them, signed in to Handgrown, from the Money page at `batch_url`, and Handgrown sends each bill once. Give them that link and say nothing is sent until they click the send button on the QuickBooks bills card there (Send bills to QuickBooks, or Send the rest or Try again after a partial send). A month with no approval has no batch yet: say the pay run needs approving on Money first. Never also enter those bills in the books another way.
+
 ## Dry run
 
 Run this first every time, including a scheduled run. It reads only.
