@@ -31,6 +31,8 @@ When someone asks how much room there is for another demo, call `handgrown_budge
 
 Read `handgrown_program_settings` before the first event. Its `pay` section shows the current version, policy and whether this person can change it. A missing, invalid or unavailable policy is not a zero rate. Read the booking slots in the same result and compare every slot length with `pay.policy.retail_demo.block_minutes`; show any mismatch before proposing a change. If the booking section is unavailable, say the slot check is incomplete.
 
+Read the expense policy (including the sample-bar price) and automatic booking limit with `handgrown_program_settings`. For changes, share `expense_policy_settings_url` or `booking_budget_settings_url` so the person can edit the setting in Handgrown. The connector refuses to approve older proposals that carry either change.
+
 When the person asks to change standard pay, show the current fees, then propose the whole new pay policy with `handgrown_propose_program_settings` and its `pay` section alone, using the current pay version. Nothing is saved then: the answer's `pay_terms_review` is the Handgrown approval view, and only a person with the pay grant who clicks Confirm in Handgrown saves it. The connector never applies it, even at Full access, so say it waits for their Confirm and share `continue_url`. `pay_settings_url` is the web page where an Admin can also edit it. Accepted offers keep their terms.
 
 ## Sample claim prices
