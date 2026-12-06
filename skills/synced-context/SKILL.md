@@ -41,10 +41,6 @@ When the brand first sets up this assistant, after the getting-started steps, as
 
 ## Record sync health
 
-Report the host’s available capabilities and installed skills version with `handgrown_sync_host_profile_set`. Register the source’s actual cadence and next run with `handgrown_sync_schedule_set` after scheduling it on the host. Remove the schedule when it ends.
-
-After each source attempt, call `handgrown_sync_run_report` with its trigger, start and end, covered window and counts. Record a successful zero-match run. If the source was partly unreadable or failed, report the error category without including addresses, message bodies or calendar titles. Retry an uncertain report with its original request ID.
-
 Use `handgrown_sync_health` to check when a source last succeeded. A quiet-source alert belongs to its connection owner. Read `handgrown_sync_settings` before preparing shared summaries. Confirm the intended audience and full-text choice before calling `handgrown_sync_settings_set`.
 
 ## Say what happened
