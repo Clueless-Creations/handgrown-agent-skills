@@ -38,3 +38,5 @@ Read `handgrown_workspace_context` when saved brand guidance helps interpret the
 Link returned Handgrown record or continuation URLs when present. A review request authorizes relevant reads; do them without asking the person to repeat the request. Create a follow-up task only when the person requested that work. End with specific open items and what the person can review in Handgrown.
 
 For a question about one ambassador’s attendance or report history, call `handgrown_person_reliability` with their member ID. Give the all-time period and the number of reports due alongside the on-time count. Report unknown strikes as unknown.
+
+When the person reliability answer includes `attendance_history`, report the rolling period with the late and early totals. Use the listed demo dates and the ambassador's checkout reason when relevant. Keep these attendance observations distinct from strikes.
