@@ -9,9 +9,9 @@
     "skills/coverage-follow-up/SKILL.md": "c52ae4921db561f61925db9443655967459b715c55235eb10c88e5f4718df774",
     "skills/event-management/SKILL.md": "d34c41450ea32cf71b32db66d75d65377a2887b1baeb4a324ad6960877fee148",
     "skills/event-materials/SKILL.md": "09d48afd14516f71334bfe1af24dc9daf9e6359251de19a957a0a4ec60fafb09",
-    "skills/handgrown-brand-operations/SKILL.md": "d2a80864fa297ed93a177a4af7dcbef5b7c99c275c1e55c5fc7f96e4e516f44b",
+    "skills/handgrown-brand-operations/SKILL.md": "4728aed95e4e6718afe57d8b3c8f621706ae26e9e90f17c738fef3c667f23298",
     "skills/handgrown-brand-operations/references/PROJECT_INSTRUCTIONS.md": "ffdf04611c01608f8186be3df1dc98d930d4de8640376d82aa130c8f6eccb8cd",
-    "skills/handgrown-brand-operations/references/ROUTINES.md": "99552d9956000491ea27fd8657251baff9074f9cbcd31f685175783aa719c8e2",
+    "skills/handgrown-brand-operations/references/ROUTINES.md": "f39fb1775a362061d122e462eb241c05ae4ee1fccc2f4e955fe8b71c41732716",
     "skills/handgrown-brand-operations/references/VERSION": "c4a2383a03bdb6739d16a0e24058e4b9c7da4e63d203e0be2f448868cc03c530",
     "skills/handgrown-brand-operations/references/core/handgrown-client-systems.md": "770746395ec129ecb724ef43684343a7953344f1b948452ad0ee2298cfbf9bf3",
     "skills/handgrown-brand-operations/references/core/handgrown-getting-started.md": "fd95307a431ffe6b5646e9f05702e8f46bd0bdb4e7d6d98ef1c958ad5eee8cfa",
@@ -37,8 +37,7 @@
     "skills/handgrown-brand-operations/references/workflows/safe-retries.md": "508c6658cc7586449793fae1766ec16e171b613a7958689dfdc4d43509ffe333",
     "skills/handgrown-brand-operations/references/workflows/shared-context.md": "98a36e2d127a1a61a59ef2b45f750da7f41cf6ac0b0ca72b366a91285a00ef39",
     "skills/handgrown-brand-operations/references/workflows/store-knowledge.md": "758b03376a025f022f92875284cdbd450b05165ddfafa99a3f72d40e306b01f7",
-    "skills/handgrown-brand-operations/references/workflows/synced-context.md": "8489d75f66444fd3e7e77d1d5a8ab21aa4113243ca2fb6e5519ad231464deb4c",
-    "skills/handgrown-brand-operations/references/workflows/task-continuity.md": "fb6e8a2946ac4bf7a36bd11253847ac2c472a98358f37c710dbee40cb60b9bd3",
+    "skills/handgrown-brand-operations/references/workflows/task-continuity.md": "13d2c37ba82f2a9013ab61b3e667b5f23a584612bd8737b9655af4145cf7c9d0",
     "skills/handgrown-records/SKILL.md": "4ed1182182b596f2cd2882993e01865f7dc6164e1aab0847eae79b2f145bfbf4",
     "skills/handgrown-records/agents/openai.yaml": "db8d9ebd4a2df141771380ed507ea956da1206a7bb2e8427035987af292db8f2",
     "skills/openai-program-jobs/SKILL.md": "c6281fefe6d6bb67d081c8019a9f5e091a72961b5d1c8af4fc99ff02939b9d11",
@@ -51,7 +50,6 @@
     "skills/safe-retries/SKILL.md": "508c6658cc7586449793fae1766ec16e171b613a7958689dfdc4d43509ffe333",
     "skills/shared-context/SKILL.md": "98a36e2d127a1a61a59ef2b45f750da7f41cf6ac0b0ca72b366a91285a00ef39",
     "skills/store-knowledge/SKILL.md": "758b03376a025f022f92875284cdbd450b05165ddfafa99a3f72d40e306b01f7",
-    "skills/synced-context/SKILL.md": "8489d75f66444fd3e7e77d1d5a8ab21aa4113243ca2fb6e5519ad231464deb4c",
-    "skills/task-continuity/SKILL.md": "fb6e8a2946ac4bf7a36bd11253847ac2c472a98358f37c710dbee40cb60b9bd3"
+    "skills/task-continuity/SKILL.md": "13d2c37ba82f2a9013ab61b3e667b5f23a584612bd8737b9655af4145cf7c9d0"
   }
 }

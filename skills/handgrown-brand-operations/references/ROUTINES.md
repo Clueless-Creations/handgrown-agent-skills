@@ -25,11 +25,6 @@ For a long product import, start a separate Duet thread for that import. Read th
 
 ## Report what the host actually runs
 
-Read the installed Handgrown package version from the plugin manifest or the Project bundle’s VERSION file. After discovery, use `handgrown_sync_host_profile_set` when available. Report `claude` for Claude chat and Claude Code or `claude_duet` for Duet, that installed package version and the capabilities this connection demonstrated. A periodic check has `always_on: false`. Report events only after an actual subscription. Read back the profile with `handgrown_sync_health`.
-
-Once a **source sync** has a confirmed schedule, use `handgrown_sync_schedule_set` for each enabled source with its source kind, platform, cadence in minutes and next run if known. A daily sync has cadence 1440. Source schedules are keyed by connection and source. Morning catch-up and weekly takeaways stay on the host unless they actually run a source sync; do not overwrite the daily source schedule to register another task. When the source schedule is removed, clear its cadence and next run in Handgrown and verify the receipt.
-
-Report each attempted source through `handgrown_sync_run_report` when available. Use the actual trigger, times, source window, counts and outcome, including a successful zero-match run. Reconcile an uncertain write with its original request ID. If a reporting tool is absent or refuses the operation, say which receipt is missing. A chat response, a saved task and a successful unattended run are distinct results.
 
 ## Existing recruiting routines
 

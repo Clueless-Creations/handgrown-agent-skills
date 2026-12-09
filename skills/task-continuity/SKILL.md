@@ -54,5 +54,3 @@ When `handgrown_approval_recommend` is listed and you made a proposal that waits
 ## Needs you
 
 Read the workspace queue with `handgrown_needs_you`. Use each source’s coverage to explain gaps. Handoff stops are assigned to the person who handed off the work. Read the person’s snoozed and done items through every returned cursor with `handgrown_needs_you_item_states`. When they confirm which item and what to do, use `handgrown_needs_you_item_state_set` at Full access. Use the stable item ID shown by Handgrown. Give a future time for snoozed, or null for done and cleared. These settings affect only their own queue. Keep the same request ID on a retry and read the result before repeating. Completing a queue item leaves its business decision open.
-
-For a pending demo request, read `handgrown_demo_request_alternate`. Confirm the exact date, local time and published pay with the person before using `handgrown_demo_request_offer_time`. Reuse the same request ID for a retry. The ambassador answers on their phone. Handgrown checks current terms and reviewer authority again before asking the store. A store counter to an approved request uses its separate existing flow.
