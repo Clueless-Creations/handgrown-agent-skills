@@ -17,7 +17,7 @@ Speak in plain words: no status names, field names or tool names, and never "tas
 
 ## Connect the brand's own system
 
-Ask what the system needs only after checking its existing setup. This integration covers applications: submitted, corrected, withdrawn, decided, returned to review, internal notes and external record IDs. It does not create applicants or sync sampling events, pay or products. The brand's own assistant can continue using its other connectors.
+Ask what the system needs only after checking its existing setup. This integration covers applications (submitted, corrected, withdrawn, decided, returned to review, internal notes and external record IDs) and the additive 3-event in-store demo scheduling lifecycle: `demo.booked`, `demo.store_confirmation_requested`, and `demo.store_confirmation_updated` (identifiers, schedule windows, and confirmation status only — never store contact emails, booking procedures, or free-text notes). It does not create applicants or sync pay or products. The brand's own assistant can continue using its other connectors.
 
 The person issues keys, creates endpoints, changes endpoint addresses and rotates signing secrets in Settings › Integrations. Never request, type, copy or save a key, signing secret or token in chat, a note or an assistant's memory. Explain the required scopes and let the person transfer the one-time secret directly into their own system. A key acts as the Admin who issued it, and stops working when they lose the required access. A key with decision permission can accept, deny or save applications without a person approving each call; acceptance can start admission and an invitation. Explain that permission and the displayed limit before the person selects it.
 
