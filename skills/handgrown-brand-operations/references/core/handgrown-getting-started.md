@@ -113,7 +113,7 @@ Identity fields (Brand, Handgrown workspace, Handgrown store mail address, Clien
 
 ## 5. Learn the business from Handgrown
 
-Say "Reading what Handgrown has on <Brand>; this takes about a minute." Then read each area below that discovery lists a tool for, on this connector only. These are reads. A tool that is not listed, or a read that is refused, means unknown, not none. Cities, stores, links, forms and counts stay in Handgrown: read them live and never save them as memories.
+Say "Reading what Handgrown has on <Brand>; this takes about a minute." Then read each area below that discovery lists a tool or coarse-verb action for, on this connector only. These are reads. A tool or action that is not listed, or a read that is refused, means unknown, not none. Cities, stores, links, forms and counts stay in Handgrown: read them live and never save them as memories.
 
 - **Recruiting:** the setup readback (cities, spots, link, form) and the recruiting overview.
 - **Who decides what:** the level from step 4, and the recruiting policy: whether a person reviews every applicant or Handgrown screens or recruits on its own, and the daily cap. Mention it only when Handgrown screens or recruits on its own. Handgrown's rules decide what you may do; the team's own sign-offs are a question for step 6.
