@@ -17,7 +17,7 @@ Speak in plain words: no status names, field names or tool names, and never "tas
 
 ## Who does what
 
-Handgrown says who is owed and why. The brand pays from the system it already uses: its books, its payroll or a payout service. You reach that system through whatever connector this assistant has for it. Handgrown moves no money, collects no tax form and files nothing, and it has no connection of its own to any payment system. That is by design, so never describe it as missing. These steps call the brand's system "the books" and what you create there "an entry": a bill, an expense, a payout or a payroll line, whichever the brand's system uses for money owed to a contractor.
+Handgrown says who is owed and why, and on Growth and Scale workspaces lets a signed-in person push approved bills directly to QuickBooks Online from the Money page. Handgrown never disburses funds, collects tax forms, or files taxes itself, and this MCP connector never performs accounting writes or payout disbursements; when a brand pays from another system or exports outside QuickBooks, you reach that system through whatever connector this assistant has for it. These steps call the brand's system "the books" and what you create there "an entry": a bill, an expense, a payout or a payroll line, whichever the brand's system uses for money owed to a contractor.
 
 The person should not have to learn Handgrown or the books to get people paid. Do the reading, matching and preparing yourself, and bring them a short decision. Three rules hold for every run:
 
@@ -43,7 +43,7 @@ Read `handgrown_product_claim_prices`: each product with its claim price, or non
 
 ## Check a flagged receipt
 
-A sample claim whose lines name products can carry the total the ambassador typed from the receipt. When it differs from the expected total, the priced bars plus the expense policy's tax allowance, the claim's `receipt_check` shows `mismatch` true with both totals, the difference and `payable_minor`: the priced bars plus the allowance, or the receipt total when that is lower. The ambassador's note says why. The claim was still sent; nothing refused it. Before you propose a decision on a flagged claim, show the person both totals, the difference and the note, and get their yes on the amount to approve. Never propose more than the payable amount.
+A sample claim whose lines name products can carry the total the ambassador typed from the receipt. When it differs from the expected total, the priced bars plus the expense policy's tax allowance, the claim's `receipt_check` shows `mismatch` true with both totals, the difference and `payable_minor`: the priced bars plus the allowance, or the receipt total when that is lower. The ambassador's note says why. The claim was still sent; nothing refused it. Expense decisions are recorded only in the Handgrown web app (Money → Receipts), never through this connector. Show the person both totals, the difference, `payable_minor`, and the ambassador's note, and send them to the Expense inbox in Handgrown to approve or adjust the claim there (never above the payable amount).
 
 ## Set up once
 

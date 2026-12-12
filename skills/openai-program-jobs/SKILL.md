@@ -5,17 +5,16 @@ description: Run a Handgrown catch-up in ChatGPT, set up three scheduled program
 
 # Handgrown in ChatGPT and dots
 
-Start with `handgrown_capabilities` on the brand's selected connection. Verify the workspace and signed-in person's access. Read `handgrown_guide` and its Program jobs topic. For a source sync, read Synced context too. Keep cursors, source permissions and delivery audiences separate by workspace. A person can say **“Catch up Handgrown”** in a chat to run the first prompt once.
+Start with `handgrown_capabilities` on the brand's selected connection. Verify the workspace and signed-in person's access. Read `handgrown_guide` and its Program jobs topic, plus `handgrown://playbooks/*` for concise workflow rules. Keep cursors, source permissions and delivery audiences separate by workspace. A person can say **“Catch up Handgrown”** in a chat to run the first prompt once.
 
 ## ChatGPT Scheduled
 
-For recurring work the person requested, ask ChatGPT to save these three tasks in the brand's time zone. Use the person's chosen times. The examples leave half an hour between the sync and the morning brief. Include the full prompt in each task; a task in a Project cannot read that Project's uploaded files. Select the authorized Handgrown app and the sources the job requires. Update an equivalent existing task in place.
+For recurring work the person requested, ask ChatGPT to save these two tasks in the brand's time zone. Use the person's chosen times. Include the full prompt in each task; a task in a Project cannot read that Project's uploaded files. Select the authorized Handgrown app and the sources the job requires. Update an equivalent existing task in place.
 
 | Task | Example time | Task prompt |
 | --- | --- | --- |
-| Catch up Handgrown | Daily at 08:30 | “Check my Handgrown workspace and Program jobs guide. Read changes since the last successful cursor and the current open queue and handoffs. Link what needs a decision. On the first run, take a baseline and show what is open.” |
-| Sync Handgrown sources | Daily at 08:00 | “Check my Handgrown workspace and Synced context guide. Read only the email or calendar sources I enabled for sync. Save permitted matches, report the covered window and counts for each source, and keep the previous successful cursor if coverage is incomplete.” |
-| Weekly Handgrown takeaways | Monday at 09:00 | “Read last week’s Handgrown events, reports and handoffs in the brand’s reporting time zone. Give the dates, counts, missing reports and takeaways with record links. Report privately here.” |
+| Catch up Handgrown | Daily at 08:30 | “Check my Handgrown workspace with `handgrown_capabilities`, `handgrown_workspace_context`, and `handgrown_needs_you`, then read recent changes via `handgrown_tasks_read` (`changes` and `operations_queue`). Summarize what needs a decision with direct Handgrown links and call out any partial coverage.” |
+| Weekly Handgrown takeaways | Monday at 09:00 | “Read last week’s Handgrown events, reports, and buyer recap in the brand’s reporting time zone. Give the dates, counts, missing reports and takeaways with record links. Report privately here.” |
 
 Read back the enabled trigger and next run in Scheduled. Check a watched run and the next unattended result for the correct workspace and source access. If a task lacks its app, permissions, available task slot or scheduler, run its prompt on request and tell the person which recurring task is missing. [ChatGPT scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)
 
@@ -27,4 +26,4 @@ An event is a reason to reread the record. Deduplicate its identity and version,
 
 ## Record the result
 
-When discovery lists the host-profile, schedule registration and run-report tools, use the installed plugin manifest version. Report the actual host as `chatgpt` or `openai_dots`. Record a daily source schedule only for an enabled source sync with a confirmed host schedule. Read back its cadence, next run and connection. The catch-up and weekly summaries remain host tasks. For each attempted source record the actual trigger, window, counts and outcome. A completed check with zero matches is a success. An unreadable source stays partial or failed. Reuse its request ID on retry. If Handgrown does not return the receipt, say which part still needs verification.
+Summarize the covered window, counts, coverage gaps, and direct Handgrown links for everything waiting on a person. Distinguish a completed zero-item check from a partial read or denied source. Reuse the original `request_id` on any retry after checking `handgrown_tasks_read` (`operation_log`). Save shared decisions or context via `handgrown_tasks_write` (`brand_context_add`) only when the person intends to share them across the workspace, and create a task via `handgrown_tasks_write` (`task_create`) when follow-up needs a human owner.
