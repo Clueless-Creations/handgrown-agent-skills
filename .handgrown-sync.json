@@ -37,7 +37,7 @@
     "skills/handgrown-brand-operations/references/workflows/safe-retries.md": "508c6658cc7586449793fae1766ec16e171b613a7958689dfdc4d43509ffe333",
     "skills/handgrown-brand-operations/references/workflows/shared-context.md": "98a36e2d127a1a61a59ef2b45f750da7f41cf6ac0b0ca72b366a91285a00ef39",
     "skills/handgrown-brand-operations/references/workflows/store-knowledge.md": "9718b8d62de7c85f7eaf9a7033efe970867896f6eccb5b6ea517d6ac156b6904",
-    "skills/handgrown-brand-operations/references/workflows/task-continuity.md": "13d2c37ba82f2a9013ab61b3e667b5f23a584612bd8737b9655af4145cf7c9d0",
+    "skills/handgrown-brand-operations/references/workflows/task-continuity.md": "a7ef4d55aa140d1bc07612ee2d049b656ca679c0d9bd9103749c50aebbaf82db",
     "skills/handgrown-records/SKILL.md": "4ed1182182b596f2cd2882993e01865f7dc6164e1aab0847eae79b2f145bfbf4",
     "skills/handgrown-records/agents/openai.yaml": "db8d9ebd4a2df141771380ed507ea956da1206a7bb2e8427035987af292db8f2",
     "skills/openai-program-jobs/SKILL.md": "754bc66234140d355f8e7073022e757828e1c4031e2655a44c93ad684d4f02c9",
@@ -50,6 +50,6 @@
     "skills/safe-retries/SKILL.md": "508c6658cc7586449793fae1766ec16e171b613a7958689dfdc4d43509ffe333",
     "skills/shared-context/SKILL.md": "98a36e2d127a1a61a59ef2b45f750da7f41cf6ac0b0ca72b366a91285a00ef39",
     "skills/store-knowledge/SKILL.md": "9718b8d62de7c85f7eaf9a7033efe970867896f6eccb5b6ea517d6ac156b6904",
-    "skills/task-continuity/SKILL.md": "13d2c37ba82f2a9013ab61b3e667b5f23a584612bd8737b9655af4145cf7c9d0"
+    "skills/task-continuity/SKILL.md": "a7ef4d55aa140d1bc07612ee2d049b656ca679c0d9bd9103749c50aebbaf82db"
   }
 }
