@@ -13,7 +13,7 @@ For recurring work the person requested, ask ChatGPT to save these two tasks in 
 
 | Task | Example time | Task prompt |
 | --- | --- | --- |
-| Catch up Handgrown | Daily at 08:30 | “Check my Handgrown workspace with `handgrown_capabilities`, `handgrown_workspace_context`, and `handgrown_needs_you`, then read recent changes via `handgrown_tasks_read` (`changes` and `operations_queue`). Summarize what needs a decision with direct Handgrown links and call out any partial coverage.” |
+| Catch up Handgrown | Daily at 08:30 | “Check my Handgrown workspace with `handgrown_capabilities`, `handgrown_workspace_context`, and `handgrown_needs_you`, then read recent changes via `handgrown_tasks_read` (`changes` and `operations_queue`). Repeat `handgrown_needs_you` with source for every not_read queue and report remaining gaps. Summarize what needs a decision with direct Handgrown links and call out any partial coverage.” |
 | Weekly Handgrown takeaways | Monday at 09:00 | “Read last week’s Handgrown events, reports, and buyer recap in the brand’s reporting time zone. Give the dates, counts, missing reports and takeaways with record links. Report privately here.” |
 
 Read back the enabled trigger and next run in Scheduled. Check a watched run and the next unattended result for the correct workspace and source access. If a task lacks its app, permissions, available task slot or scheduler, run its prompt on request and tell the person which recurring task is missing. [ChatGPT scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)
